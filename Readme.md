@@ -1,7 +1,7 @@
 # 🎵 KrishMusic
 
-KrishMusic is a modern mobile music player built using **React Native + Expo**.
-It allows users to search, play, manage, and organize songs with a smooth UI experience.
+KrishMusic is a modern mobile music player built using **React Native + Expo**
+It allows users to search, play, manage, and organize songs with a smooth UI experience
 
 ---
 
